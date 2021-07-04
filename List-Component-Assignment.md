@@ -1,5 +1,6 @@
 1. Explain what does the simple List component does.
-List is a higher order component. It is a memoized WrappedListComponent.
+
+List is a higher order component. It has memoized WrappedListComponent.
 memo() returns the same result for the same prop. It compares only prop changes and by default it makes a shallow comparison.
 
 2. What problems / warnings is there with code?
